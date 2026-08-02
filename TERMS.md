@@ -1,6 +1,6 @@
 # Myko — Terms of Service
 
-_Last updated: 13 July 2026_
+_Last updated: 2 August 2026_
 
 These Terms of Service ("Terms") govern your use of **Myko**, the community assistant bot ("Myko", "the bot", "we", "our") operated for the official Meshy Community Discord server. By interacting with Myko — including messaging it in a channel, sending it a direct message, or participating in the Meshy Contributor Program through it — you agree to these Terms. If you do not agree, do not interact with the bot.
 
@@ -8,10 +8,12 @@ These Terms of Service ("Terms") govern your use of **Myko**, the community assi
 
 Myko is a Discord bot that provides:
 
-- **Community support** — answering questions using Meshy's public help-center content, opening support threads, and translating messages.
+- **Community assistance** — welcoming new members, translating non-English messages, and related community automations.
 - **Moderation** — detecting and removing spam, scam, and phishing content in the server.
 - **Meshy Contributor Program** — accepting applications via direct message, collecting contribution links, and managing associated Discord roles.
 - **Community engagement** — daily challenges, voting, and related features.
+
+Help-center support Q&A (answering product questions and linking help articles) is handled by a **separate, dedicated support bot** and is no longer provided by Myko.
 
 Myko is provided as a free service to members of the Meshy Community server.
 
@@ -37,7 +39,7 @@ Participation in the Meshy Contributor Program is voluntary and subject to revie
 
 ## 5. User Content
 
-You retain ownership of the content you submit to Myko (messages, application details, contribution links). By submitting content, you grant us permission to process it for the purposes of operating the services described above (support, moderation, and the Contributor Program). You are responsible for ensuring you have the right to share any links or materials you submit.
+You retain ownership of the content you submit to Myko (messages, application details, contribution links). By submitting content, you grant us permission to process it for the purposes of operating the services described above (community assistance, moderation, community events, and the Contributor Program). You are responsible for ensuring you have the right to share any links or materials you submit.
 
 By submitting content — including your Meshy projects, contribution links, and any related media — you grant us a non-exclusive, royalty-free, worldwide license to use, reproduce, display, and distribute that content in our marketing and promotional materials (for example, on our website, social media, and community channels), as we see fit and without further notice or compensation. You confirm that you have the rights necessary to grant this permission for any content you submit.
 
@@ -51,7 +53,7 @@ Myko relies on third-party services to function, including Discord, AI providers
 
 ## 8. Disclaimer
 
-Myko is provided "as is" and "as available", without warranties of any kind. Myko's responses — including support answers and help-article links — are provided for convenience and may be incomplete or inaccurate. They are not official Meshy support or professional advice, and you should verify important information through official Meshy channels.
+Myko is provided "as is" and "as available", without warranties of any kind. Myko's responses — including translations and automated replies — are provided for convenience and may be incomplete or inaccurate. They are not official Meshy support or professional advice, and you should verify important information through official Meshy channels.
 
 ## 9. Limitation of Liability
 
